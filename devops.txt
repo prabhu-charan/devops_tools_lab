@@ -1,0 +1,13 @@
+This file is created to show the creation and execution of github commands.
+
+To create a GitHub account and perform various Git operations such as initializing a repository, 
+adding files, committing changes, connecting to a remote repository, and uploading files to GitHub.
+REQUIRED SOFTWARE
+
+Git installed on your system
+
+Web browser to access GitHub
+
+THEORY
+Git is a distributed version control system that tracks changes in files. GitHub is a cloud-based
+hosting platform used to store and collaborate on Git repositories.
